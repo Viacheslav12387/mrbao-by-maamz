@@ -36,7 +36,7 @@ const MRBAO = {
       { id: 'z8', name: 'Pierożki Gyoza z warzywami (6 szt.)', img: 'gyoza', price: 18, desc: 'Pierożki gyoza z warzywami.' },
     ] },
     { id: 'sosy', name: 'Sosy', note: 'dodatkowy sos', type: 'cards', items: [
-      { id: 'o1', name: 'Majonez mango', price: 4 },
+      { id: 'o1', name: 'Majonez mango', img: 'mango-mayo', price: 4 },
       { id: 'o2', name: 'Majonez miodowo-czosnkowy', img: 'honey-garlic-mayo', price: 4 },
       { id: 'o3', name: 'Majonez ziołowy', img: 'herb-mayo', price: 4 },
       { id: 'o4', name: 'Majonez pikantny', img: 'spicy-mayo', price: 4 },

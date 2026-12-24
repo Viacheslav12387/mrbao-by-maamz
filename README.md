@@ -37,7 +37,7 @@ Edytuj `js/data.js`: każde danie ma `name`, `price`, `desc` i opcjonalnie `img`
 
 ## Uwagi
 - Menu i ceny według karty z listopada 2026: Bao, Asian Bowls, Wok & Asian Plates, Przystawki, Sosy, Napoje (29 pozycji, PL i EN).
-- Zdjęcia dań w images/ (WebP). Brakuje tylko zdjęcia Majonezu mango.
+- Zdjęcia wszystkich dań, sosów i napojów w images/ (WebP).
 - Płatność nie odbywa się na stronie: lokal potwierdza zamówienie na WhatsAppie i podaje numer do BLIK.
 - Projekt i wykonanie: WebDesignStudio.digital
 
