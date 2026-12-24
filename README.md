@@ -4,7 +4,7 @@ Prezentacja nowej strony restauracji MR BAO by Maamz (Wolska 50A, Warszawa Wola)
 
 ## Podstrony
 - `index.html` – strona główna (hero, polecane dania, jak zamówić, adres i godziny)
-- `menu.html` – pełne menu z cenami, wyszukiwarka, zakładki kategorii, wybór sosu
+- `menu.html` – pełne menu z cenami, wyszukiwarka, zakładki kategorii
 - `o-nas.html` – historia lokalu
 - `kontakt.html` – adres, telefon, e-mail, godziny z podświetlonym dniem
 
@@ -36,7 +36,8 @@ images/      – zdjęcia dań (WebP)
 Edytuj `js/data.js`: każde danie ma `name`, `price`, `desc` i opcjonalnie `img` (nazwa pliku z `images/` bez rozszerzenia).
 
 ## Uwagi
-- Zdjęcia dań: oryginalne zdjęcia lokalu (images/), Bang Bang Chicken Bao i kilka przystawek nie ma jeszcze zdjęcia.
+- Menu i ceny według karty z listopada 2026: Bao, Asian Bowls, Wok & Asian Plates, Przystawki, Sosy, Napoje (29 pozycji, PL i EN).
+- Zdjęcia dań: oryginalne zdjęcia lokalu (images/). Bang Bang Chicken Bao, dania z woka i część przystawek nie mają jeszcze zdjęć.
 - Płatność nie odbywa się na stronie: lokal potwierdza zamówienie na WhatsAppie i podaje numer do BLIK.
 - Projekt i wykonanie: WebDesignStudio.digital
 
