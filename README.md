@@ -37,7 +37,7 @@ Edytuj `js/data.js`: każde danie ma `name`, `price`, `desc` i opcjonalnie `img`
 
 ## Uwagi
 - Menu i ceny według karty z listopada 2026: Bao, Asian Bowls, Wok & Asian Plates, Przystawki, Sosy, Napoje (29 pozycji, PL i EN).
-- Zdjęcia dań: oryginalne zdjęcia lokalu (images/). Bang Bang Chicken Bao, dania z woka i część przystawek nie mają jeszcze zdjęć.
+- Zdjęcia dań w images/ (WebP). Brakuje tylko zdjęcia Majonezu mango.
 - Płatność nie odbywa się na stronie: lokal potwierdza zamówienie na WhatsAppie i podaje numer do BLIK.
 - Projekt i wykonanie: WebDesignStudio.digital
 
